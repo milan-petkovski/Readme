@@ -1,30 +1,31 @@
 # Premium Client Demos & High-Conversion Prototypes
 
 <p>
-  <img src="https://img.shields.io/badge/Projects-32_Demos-emerald" alt="32 Projects" />
+  <img src="https://img.shields.io/badge/Projects-33_Demos-emerald" alt="33 Projects" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-ISC-blue.svg" alt="License: ISC" /></a>
+  <img src="https://img.shields.io/badge/HTML5%20%2F%20CSS3%20%2F%20JS-Zero_Build-E34F26" alt="HTML5 CSS3 JS" />
   <img src="https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
   <img src="https://img.shields.io/badge/React-19.x-61DAFB?logo=react&logoColor=black" alt="React 19" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
 </p>
 
-A high-performance collection of **32 production-grade demo projects & prototypes** engineered to bridge the gap between initial client concepts and full-scale digital realities. These aren't just "demos"—they are high-conversion, Awwwards-caliber prototypes designed to secure high-ticket client wins by showcasing the absolute limit of modern web performance and aesthetics.
+A high-performance collection of **33 production-grade demo projects & prototypes** (18 zero-build standalone HTML/CSS/JS sites and 15 Vite/React workspaces) engineered to bridge the gap between initial client concepts and full-scale digital realities. These are not generic templates, but high-conversion prototypes designed to win client contracts by showcasing modern web performance, clear UX hierarchy, and tailored visual identity.
 
 > **"If you can't wow them with a demo, you won't win the contract."**  
-> This monorepo is the engine behind that "WOW" factor.
+> This monorepo is the engine behind that first impression.
 
-## ⚡ The 2026 Tech Edge (Bleeding Edge Optimization)
+## The 2026 Tech Edge
 
-To win over modern clients, speed isn't optional—it's a requirement. This workspace is optimized with a **Developer-First / Client-Focused** architecture:
+To win over modern clients, speed and craft are not optional; they are the baseline. This workspace combines two complementary delivery architectures:
 
-- **The Engine:** [Vite 8](https://vite.dev/) powered by **Rolldown & Oxc**. Builds are nearly instantaneous, and client previews are buttery smooth.
-- **The Core:** [React 19](https://react.dev/) using the latest concurrent features for zero-lag UI transitions, alongside pure Vanilla modern JS modules.
-- **The Visuals:** [Tailwind CSS 4](https://tailwindcss.com/) for ultra-lightweight, CSS-first styling that scales.
-- **The Soul:** [GSAP 3.15+](https://greensock.com/gsap/) for those "premium-feel" animations that clients associate with top-tier brands.
+- **Zero-Build Standalone Demos (18 projects):** Pure semantic HTML5, modern CSS, and Vanilla JS with custom inline SVG icons, instant loading, and direct Netlify deployment without any bundler overhead.
+- **Vite 8 Engine (15 workspaces):** Powered by **Rolldown & Oxc** for near-instant builds and smooth client previews.
+- **React 19 Core:** Modern concurrent UI architecture alongside clean ES modules.
+- **Tailwind CSS 4 & GSAP 3.15+:** Ultra-lightweight CSS-first styling and fluid motion where rich interactive flows are required.
 
-## 📂 Strategic Portfolio Showcase
+## Strategic Portfolio Showcase
 
-Each project here was built with a specific client goal in mind: proving that a high-end digital presence is achievable in record time.
+Each project here was built with a specific client goal in mind: proving that a bespoke digital presence can be delivered fast and focused on conversion.
 
 | Project                     | Client Niche               | Strategic Focus                                                 |
 | :-------------------------- | :------------------------- | :-------------------------------------------------------------- |
@@ -34,10 +35,10 @@ Each project here was built with a specific client goal in mind: proving that a 
 | **Grilli**                  | Classic Steakhouse         | Dark, mood-driven design that triggers immediate appetite.      |
 | **Kafana Prijepolje**       | Cultural / Ethnic          | Blending traditional hospitality with modern web accessibility. |
 | **Eco Coolers Pro**         | B2B / Industrial           | Clean, professional layout focused on lead generation & specs.  |
-| **Elena Vance**             | Personal Branding          | "Expert-level" typography and minimalist portfolio flow.        |
+| **Elena Vance**             | Personal Branding          | Editorial typography and minimalist portfolio flow.             |
 | **Duomo**                   | Fast-Casual Italian        | Mobile-first interactive menus for on-the-go conversion.        |
 | **Donji Grad**              | Urban Social / Cafe        | Scroll-triggered lifestyle animations that build brand vibe.    |
-| **Cosak**                   | Local Bistro / Bar         | Hyper-optimized "one-tap" information access.                   |
+| **Cosak**                   | Local Bistro / Bar         | Hyper-optimized one-tap information access.                     |
 | **Kafanica Kod Dede**       | Rustic / Traditional       | Custom illustrative elements for unique brand identity.         |
 | **Kararavan International** | Logistics / Travel         | Complex data routing handled with elegant, simple UI.           |
 | **Pravi Spoj**              | Modern Networking          | High-friction form optimization using Zod & TanStack.           |
@@ -49,7 +50,7 @@ Each project here was built with a specific client goal in mind: proving that a 
 | **Slatka Mala Kafanica**    | Traditional Serbian Tavern | Warm rustic charm, interactive menu & table reservations.       |
 | **Valore Interiors**        | Bespoke Interior & Joinery | High-end dark minimalism, category portfolio & mobile leads.    |
 | **Tim Plast**               | PEHD Tanks & Reservoirs    | Interactive tank & septic volume configurator, WhatsApp & email leads. |
-| **MB Shop**                 | Boutique Gift & Kids Shop  | Clean Kindershop-style catalog, Eugen chocolates, instant WhatsApp order. |
+| **MB Shop**                 | Boutique Gift & Kids Shop  | Clean catalog layout, Eugen chocolates & instant WhatsApp order. |
 | **Ora Books**               | Publishing & Bookbinding   | Editorial elegance, live publishing cost calculator, sample excerpts & author consultation booking. |
 | **3D Stolarski Šabloni**    | Carpentry & 3D Tools       | Custom 3D-printed templates for carpenters, quick ordering & precision tools. |
 | **Ana Drobnjak**            | Nutrition & Dietetics      | Personalized nutrition plans, interactive client onboarding & 48h plan turnaround. |
@@ -60,47 +61,60 @@ Each project here was built with a specific client goal in mind: proving that a 
 | **Rodjendan**               | Interactive Greeting       | Interactive birthday card with microphone candle blowing, realistic flame & fireworks. |
 | **SILA Beauty Studio**      | Aesthetic & Body Treatments | Doctor-supervised EMS, cavitation, lymphatic drainage & IV therapy with consultation booking. |
 | **Prevent Plus Q**          | Workplace Health & Safety  | B2B OSH compliance, risk assessment documentation & direct consultation scheduling in Belgrade. |
+| **Klima Centar Valjevo**    | HVAC & Heat Pumps          | AC and heat pump sales, installation, servicing, pricing overview & one-tap inquiry in Valjevo. |
 
-## 🚀 Performance Engineering (For the Nerds)
+## Performance Engineering
 
-Behind the marketing shine is a robust developer setup:
+Behind the presentation is a disciplined engineering setup:
 
-- **Oxc Transformation:** Sub-second transformation times across modern Vite workspaces.
-- **Zero-Config Tailwind 4:** Leveraging the new CSS-first engine for minimal bundle sizes.
-- **Unified Workspace:** Monorepo architecture for disk efficiency and dependency sync.
+- **Zero-Build Static Speed:** All recent client demos run on pure HTML, CSS, and Vanilla JS with relative paths, zero framework bloat, and instant TTFB on Netlify CDN.
+- **Oxc Transformation:** Sub-second transformation times across Vite 8 workspaces.
+- **Zero-Config Tailwind 4:** CSS-first engine for minimal bundle sizes.
+- **Unified Workspace:** Monorepo architecture for disk efficiency and dependency sync across Node-based projects.
 
-## 🛠️ Developer Workflow
+## Developer Workflow
 
-1. **Get Started:**
+### 1. Standalone HTML / CSS / JS Demos (18 projects)
+
+Projects such as `klima-centar`, `prevent-plus-q`, `sila-beauty-studio`, `di-plans`, and `3d-stolarski-sabloni` require no install or build step. Open `index.html` directly in a browser or serve the folder locally:
+
+```bash
+npx serve "klima-centar"
+```
+
+### 2. Vite / React Workspaces (15 projects)
+
+1. **Install Dependencies:**
 
    ```bash
    npm install
    ```
 
-2. **Run a Project:**
+2. **Run a Workspace Project:**
 
    ```bash
-   cd "Restoranvizija" # or any other folder
+   cd "Restoranvizija" # or any Vite workspace folder
    npm run dev
    ```
 
 3. **Build All Workspaces:**
+
    ```bash
-   npm run build # from root
+   npm run build # from repository root
    ```
 
 ---
 
-## ☕ The Story & Support
+## The Story & Support
 
-Hi! I am Milan, a 20-year-old student and web developer from Serbia. I created this collection of production-grade client prototypes to demonstrate what's possible when cutting-edge design meets sub-second web performance.
+Hi! I am Milan, a 20-year-old student and web developer from Serbia. I created this collection of production-grade client prototypes to demonstrate what is possible when tailored design meets sub-second web performance.
 
 If these prototypes inspire your projects or save you development time and you want to support my late-night coding sessions, you can buy me a coffee!
 
-💖 [Support my work via PayPal](https://paypal.me/milanwebportal)
+[Support my work via PayPal](https://paypal.me/milanwebportal)
 
 Every donation means a lot and helps me maintain and build new open-source projects. Thank you!
 
 ---
 
-<p align="center">Made with ❤️ by <b>Milan Web Portal</b></p>
+<p align="center">Made by <b>Milan Web Portal</b></p>

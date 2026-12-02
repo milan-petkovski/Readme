@@ -26,7 +26,7 @@ All core projects maintain their canonical README documentation here and inside 
 - [**GEO Ride Simulator**](GEO%20Ride.md) ([GitHub Repo](https://github.com/milan-petkovski/GEO-Ride)): Real-time 3D geospatial driving simulation built with Mapbox and Three.js.
 - [**GymGO Fitness App**](GymGO.md) ([GitHub Repo](https://github.com/milan-petkovski/GymGO)): Cross-platform athlete workout tracker built with React Native and Supabase.
 - [**KickALL Ecosystem**](KickALL.md) ([GitHub Repo](https://github.com/milan-petkovski/KickALL)): Kick.com live streaming automation suite, moderation bots, and OBS overlays.
-- [**Demo Sajtovi Monorepo**](Demo%20sajtovi.md) ([GitHub Repo](https://github.com/milan-petkovski/Demo-Sajtovi)): 30 production-grade client prototypes across diverse business niches.
+- [**Demo Sajtovi Monorepo**](Demo%20sajtovi.md) ([GitHub Repo](https://github.com/milan-petkovski/Demo-Sajtovi)): 33 production-grade client prototypes across diverse business niches.
 - [**Tutz Community Platform**](Tutz.md) ([Live Portal](https://tutz.milanwebportal.com)): Creator portal, live giveaways, interactive quizzes, and e-commerce shop.
 
 ---
