@@ -49,7 +49,7 @@ Visit [/linktree](https://tutz.milanwebportal.com/linktree) to quickly access:
 
 - Direct links to the latest YouTube uploads and live broadcasts.
 - Channel support options via secure PayPal donations.
-- Verified discount codes from official brand partners (Noro, Obsbot, Waterdrop, Temu, DXRacer).
+- Verified discount codes from official brand partners (Noro, Waterdrop, Temu, DXRacer).
 
 ---
 
