@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="https://diametrix-systems.com">
+  <a href="https://diametrix-systems.milanwebportal.com">
     <img src="https://img.shields.io/badge/POSETI-WEBSITE-d81a23?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Poseti Sajt" />
   </a>
 </p>
@@ -20,7 +20,7 @@ Diametrix Systems predstavlja vrhunac preciznosti u industriji sečenja i bušen
 | Kategorija | Informacije |
 | :--- | :--- |
 | **🚀 Projekat** | Diametrix |
-| **🌐 URL** | [diametrix-systems.com](https://diametrix-systems.com) |
+| **🌐 URL** | [diametrix-systems.milanwebportal.com](https://diametrix-systems.milanwebportal.com) |
 | **🎨 Dizajn** | Industrial / Engineering Focus |
 | **🛠️ Tip** | Sajt industrijskih usluga |
 | **✍️ Autor** | Milan Petkovski |
