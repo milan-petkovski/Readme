@@ -4,7 +4,7 @@ Welcome to the official presentation of the digital world of **TUTZ** - a premie
 
 This repository contains the complete source code for both official platforms:
 
-- **Tutz Website** &rarr; [tutz.milanwebportal.com](https://tutz.milanwebportal.com/)
+- **Tutz Website** &rarr; [tutz.rs](https://tutz.rs/)
 - **Tutz Shop** &rarr; [tutzshop.com](https://tutzshop.com/)
 
 ---
@@ -19,7 +19,7 @@ Tutz is a leading gaming content creator, streamer, and founder of one of the fa
 | **YouTube**         | [youtube.com/@TutzOfficial](https://youtube.com/@TutzOfficial) | **73.5k +**         |
 | **Kick**            | [kick.com/tutz_live](https://kick.com/tutz_live)               | **2.5k +**          |
 | **Instagram**       | [instagram.com/tutzgaming](https://instagram.com/tutzgaming)   | **2.4k +**          |
-| **Viber Community** | [Join the Viber Group](https://tutz.milanwebportal.com/viber)  | **3k +**            |
+| **Viber Community** | [Join the Viber Group](https://tutz.rs/viber)  | **3k +**            |
 | **Roblox**          | [Roblox Community Group](https://roblox.com/share/g/811134870) | **2.5k +**          |
 
 ---
@@ -28,7 +28,7 @@ Tutz is a leading gaming content creator, streamer, and founder of one of the fa
 
 ### 1. Official Giveaway Competitions
 
-Visit [/giveaway](https://tutz.milanwebportal.com/giveaway) to participate in verified gaming item giveaways:
+Visit [/giveaway](https://tutz.rs/giveaway) to participate in verified gaming item giveaways:
 
 - **Real-Time Countdown**: Millisecond-accurate timer counting down to the live draw.
 - **Fair Participation**: Transparent entry requirements via official creator channels (YouTube, Kick, TikTok).
@@ -37,7 +37,7 @@ Visit [/giveaway](https://tutz.milanwebportal.com/giveaway) to participate in ve
 
 ### 2. Interactive Gaming Quiz: "Which Class Are You in 99 Nights in the Forest?"
 
-Visit [/kviz](https://tutz.milanwebportal.com/kviz) to put your survival instincts to the test:
+Visit [/kviz](https://tutz.rs/kviz) to put your survival instincts to the test:
 
 - 30 situational questions set deep in the nocturnal forest.
 - Smart scoring algorithm determining your unique class archetype and team role.
@@ -45,7 +45,7 @@ Visit [/kviz](https://tutz.milanwebportal.com/kviz) to put your survival instinc
 
 ### 3. Official Links & Creator Support
 
-Visit [/linktree](https://tutz.milanwebportal.com/linktree) to quickly access:
+Visit [/linktree](https://tutz.rs/linktree) to quickly access:
 
 - Direct links to the latest YouTube uploads and live broadcasts.
 - Channel support options via secure PayPal donations.
@@ -127,7 +127,7 @@ Every donation means a lot and helps power server hosting and future community u
 
 ## Official Channels & Contact
 
-- **Website**: [https://tutz.milanwebportal.com/](https://tutz.milanwebportal.com/)
+- **Website**: [https://tutz.rs/](https://tutz.rs/)
 - **Shop**: [https://tutzshop.com/](https://tutzshop.com/)
 - **Business Inquiries**: [tutzmanager@gmail.com](mailto:tutzmanager@gmail.com)
 - **Technical Architecture & Development**: [Milan Web Portal](https://milanwebportal.com)
