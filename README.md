@@ -26,7 +26,7 @@ All core projects maintain their canonical README documentation here and inside 
 - [**GEO Ride Simulator**](GEO%20Ride.md) ([GitHub Repo](https://github.com/milan-petkovski/GEO-Ride)): Real-time 3D geospatial driving simulation (`v1.2.8`) built with Mapbox GL JS and Three.js (129/129 automated tests).
 - [**GymGO Fitness App**](GymGO.md) ([GitHub Repo](https://github.com/milan-petkovski/GymGO)): Cross-platform athlete workout tracker (`v1.0.4`) with Smart Algorithmic Overload Engine, 566+ food macro database, offline-first sync, Expo 54, React Native 0.81, and Supabase.
 - [**KickALL Ecosystem**](KickALL.md) ([GitHub Repo](https://github.com/milan-petkovski/KickALL)): Kick.com live streaming automation suite, 4 specialized studios, moderation bots, and OBS overlays (288/288 automated tests).
-- [**Demo Sajtovi Monorepo**](Demo%20sajtovi.md) ([GitHub Repo](https://github.com/milan-petkovski/Demo-Sajtovi)): 33 production-grade client prototypes (18 zero-build HTML/CSS/JS + 15 Vite 8/React 19 workspaces) across diverse business niches.
+- [**Demo Sajtovi Monorepo**](Demo%20sajtovi.md) ([GitHub Repo](https://github.com/milan-petkovski/Demo-Sajtovi)): Unified Demo Hub (`demo.milanwebportal.com`) with 39 client projects (38 published on hub: 24 zero-build HTML/CSS/JS + 14 pre-built Vite/React legacy demos), automated expiry guard, and PIN-protected `/demo` dashboard.
 - [**Tutz Community Platform**](Tutz.md) ([Live Portal](https://tutz.rs)): Creator portal, real-time giveaways, interactive quizzes, and e-commerce shop (`tutzshop.com`).
 
 ---

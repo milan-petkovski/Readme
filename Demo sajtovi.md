@@ -1,107 +1,110 @@
-# Premium Client Demos & High-Conversion Prototypes
+# Premium Client Demos & Unified Demo Hub
 
 <p>
-  <img src="https://img.shields.io/badge/Projects-33_Demos-emerald" alt="33 Projects" />
+  <img src="https://img.shields.io/badge/Projects-39_Total-emerald" alt="39 Projects" />
+  <img src="https://img.shields.io/badge/Demo_Hub-38_Published-d3ad7f" alt="38 Published on Hub" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-ISC-blue.svg" alt="License: ISC" /></a>
   <img src="https://img.shields.io/badge/HTML5%20%2F%20CSS3%20%2F%20JS-Zero_Build-E34F26" alt="HTML5 CSS3 JS" />
   <img src="https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
   <img src="https://img.shields.io/badge/React-19.x-61DAFB?logo=react&logoColor=black" alt="React 19" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/Netlify-Edge_Functions-00C7B7?logo=netlify&logoColor=white" alt="Netlify Edge Functions" />
 </p>
 
-A high-performance collection of **33 production-grade demo projects & prototypes** (18 zero-build standalone HTML/CSS/JS sites and 15 Vite/React workspaces) engineered to bridge the gap between initial client concepts and full-scale digital realities. These are not generic templates, but high-conversion prototypes designed to win client contracts by showcasing modern web performance, clear UX hierarchy, and tailored visual identity.
+A unified monorepo and automated publishing platform hosting **39 client demo projects & prototypes** (**38** published through the **Unified Demo Hub** at `https://demo.milanwebportal.com/<slug>/`: **24** zero-build standalone HTML/CSS/JS sites and **14** pre-built legacy Vite/React demos, plus **1** standalone interactive greeting app `Rodjendan`). Every client demo is art-directed, mobile-first, and focused on conversion rather than generic templates.
 
 > **"If you can't wow them with a demo, you won't win the contract."**  
-> This monorepo is the engine behind that first impression.
+> One repository, one Netlify deployment, instant subfolder publishing, automated expiry guard, and a PIN-protected internal dashboard.
 
-## The 2026 Tech Edge
+## Unified Demo Hub Architecture (`demo.milanwebportal.com`)
 
-To win over modern clients, speed and craft are not optional; they are the baseline. This workspace combines two complementary delivery architectures:
+Instead of managing dozens of separate Netlify sites, every client demo deploys from this single repository (`main`) into the unified Netlify project `mwp-demos` (`https://demo.milanwebportal.com`):
 
-- **Zero-Build Standalone Demos (18 projects):** Pure semantic HTML5, modern CSS, and Vanilla JS with custom inline SVG icons, instant loading, and direct Netlify deployment without any bundler overhead.
-- **Vite 8 Engine (15 workspaces):** Powered by **Rolldown & Oxc** for near-instant builds and smooth client previews.
-- **React 19 Core:** Modern concurrent UI architecture alongside clean ES modules.
-- **Tailwind CSS 4 & GSAP 3.15+:** Ultra-lightweight CSS-first styling and fluid motion where rich interactive flows are required.
+- **Central Registry (`demos-registry.json`):** Single source of truth for all `38` published demos (`slug`, `client`, `created`, `updated`, `expires`, `type`, `spaSlugs`, and case-insensitive `excludedFolders`).
+- **Fast Static Assembler (`scripts/assemble-demos.mjs`):** Runs on Netlify build (`~1s` with `NPM_FLAGS="--dry-run"`), copies all `24` plain HTML demos and `14` pre-built `legacy-builds/`, injects `<meta name="robots" content="noindex, nofollow">` and `/mwp-demo-guard.js`, and generates the `/demo/` overview dashboard (`public-demos/`).
+- **Centralized Demo Guard (`mwp-demo-guard.js`):**
+  - Renders a pinned top bar (`Besplatan demo za <Klijent> | Aktivan do <DD.MM.YYYY.>`) with a direct **`Piši za izmene`** WhatsApp CTA and automatic fixed/sticky navbar offset adjustment.
+  - Automatically displays a branded Milan Web Portal expiry lock screen after the 10-day window (bypassable on `localhost`, `file:`, or via `?preview=1`, testable via `?test_expired=1`).
+  - Silently records demo opens via Supabase RPC (`public.demo_views`) for live sales follow-up tracking.
+- **PIN-Protected Internal Hub (`/demo`):** Protected server-side by a Netlify Edge Function (`netlify/edge-functions/demo-hub-auth.ts`) with constant-time PIN verification (`DEMO_HUB_PIN`), signed HMAC-SHA256 `HttpOnly` session cookies (30 days), `no-store` caching, and a sortable/filterable client dashboard (`scripts/demo-hub-template.html`).
+- **Routing, SEO Isolation & Custom 404 (`netlify.toml`, `404.html`, `robots.txt`):** Root `/` redirects (`302`) to `https://milanwebportal.com/demo`, SPA rewrites handle legacy React routers (`duomo`, `elena-vance`, `pravi-spoj`), `X-Robots-Tag: noindex, nofollow` + `Disallow: /` keep client drafts out of search engines, and unmatched paths render a branded `404.html`.
+- **Automated Hub Verification (`scripts/verify-hub.mjs`):** Zero-dependency integrity checker (`npm test`) validating registry schemas, slug uniqueness, case-insensitive exclusions, legacy builds, `netlify.toml` SPA rules, UTF-8 without BOM, guard injection, and assembled output.
 
-## Strategic Portfolio Showcase
+## Strategic Portfolio Showcase (39 Projects)
 
-Each project here was built with a specific client goal in mind: proving that a bespoke digital presence can be delivered fast and focused on conversion.
+Each project was built with a specific client goal in mind: proving that a bespoke digital presence can be delivered fast and engineered for conversion.
 
-| Project                     | Client Niche               | Strategic Focus                                                 |
-| :-------------------------- | :------------------------- | :-------------------------------------------------------------- |
-| **Restoranvizija**          | Fine Dining / Fusion       | Visual storytelling & premium reservation UX.                   |
-| **Vegeterija**              | Health & Lifestyle         | Fresh, vibrant aesthetics with lightning-fast load times.       |
-| **Chicolata mazz**          | Luxury Artisanal           | High-end product showcase with glassmorphism & fluid motion.    |
-| **Grilli**                  | Classic Steakhouse         | Dark, mood-driven design that triggers immediate appetite.      |
-| **Kafana Prijepolje**       | Cultural / Ethnic          | Blending traditional hospitality with modern web accessibility. |
-| **Eco Coolers Pro**         | B2B / Industrial           | Clean, professional layout focused on lead generation & specs.  |
-| **Elena Vance**             | Personal Branding          | Editorial typography and minimalist portfolio flow.             |
-| **Duomo**                   | Fast-Casual Italian        | Mobile-first interactive menus for on-the-go conversion.        |
-| **Donji Grad**              | Urban Social / Cafe        | Scroll-triggered lifestyle animations that build brand vibe.    |
-| **Cosak**                   | Local Bistro / Bar         | Hyper-optimized one-tap information access.                     |
-| **Kafanica Kod Dede**       | Rustic / Traditional       | Custom illustrative elements for unique brand identity.         |
-| **Kararavan International** | Logistics / Travel         | Complex data routing handled with elegant, simple UI.           |
-| **Pravi Spoj**              | Modern Networking          | High-friction form optimization using Zod & TanStack.           |
-| **Pozivnice.mj**            | Event & Wedding Stationery | Interactive RSVP flows & luxury digital invitations.            |
-| **Igraonica Uzivancija**    | Kids Playcenter & Venue    | Vibrant, family-friendly layout & reservation inquiries.        |
-| **Midorijama House**        | Architecture & Hospitality | Zen minimalist aesthetic, high-res visual gallery.              |
-| **The Cups Cafeteria**      | Specialty Coffee Roaster   | Artisanal brand storytelling & dynamic coffee menus.            |
-| **Frizerski salon**         | Luxury Men's Grooming      | Dark aesthetic, transparent pricing & instant WhatsApp booking. |
-| **Slatka Mala Kafanica**    | Traditional Serbian Tavern | Warm rustic charm, interactive menu & table reservations.       |
-| **Valore Interiors**        | Bespoke Interior & Joinery | High-end dark minimalism, category portfolio & mobile leads.    |
-| **Tim Plast**               | PEHD Tanks & Reservoirs    | Interactive tank & septic volume configurator, WhatsApp & email leads. |
-| **MB Shop**                 | Boutique Gift & Kids Shop  | Clean catalog layout, Eugen chocolates & instant WhatsApp order. |
-| **Ora Books**               | Publishing & Bookbinding   | Editorial elegance, live publishing cost calculator, sample excerpts & author consultation booking. |
-| **3D Stolarski Šabloni**    | Carpentry & 3D Tools       | Custom 3D-printed templates for carpenters, quick ordering & precision tools. |
-| **Ana Drobnjak**            | Nutrition & Dietetics      | Personalized nutrition plans, interactive client onboarding & 48h plan turnaround. |
-| **DI PLANS**                | Construction Engineering   | Engineering & technical consulting, property inspection & documentation audits. |
-| **DM Professional**         | Accounting & Finance       | Specialized bookkeeping for construction firms & SMEs, direct lead inquiries. |
-| **Keramičar Miša**          | Tile & Ceramic Craft       | Bathroom & terrace tiling portfolio, one-tap Viber/WhatsApp call and inquiry. |
-| **Kickpoint.rs**            | Streetwear & Sneakers      | Top trending sneaker drops in Serbia, cash on delivery & 48h home delivery. |
-| **Rodjendan**               | Interactive Greeting       | Interactive birthday card with microphone candle blowing, realistic flame & fireworks. |
-| **SILA Beauty Studio**      | Aesthetic & Body Treatments | Doctor-supervised EMS, cavitation, lymphatic drainage & IV therapy with consultation booking. |
-| **Prevent Plus Q**          | Workplace Health & Safety  | B2B OSH compliance, risk assessment documentation & direct consultation scheduling in Belgrade. |
-| **Klima Centar Valjevo**    | HVAC & Heat Pumps          | AC and heat pump sales, installation, servicing, pricing overview & one-tap inquiry in Valjevo. |
-
-## Performance Engineering
-
-Behind the presentation is a disciplined engineering setup:
-
-- **Zero-Build Static Speed:** All recent client demos run on pure HTML, CSS, and Vanilla JS with relative paths, zero framework bloat, and instant TTFB on Netlify CDN.
-- **Oxc Transformation:** Sub-second transformation times across Vite 8 workspaces.
-- **Zero-Config Tailwind 4:** CSS-first engine for minimal bundle sizes.
-- **Unified Workspace:** Monorepo architecture for disk efficiency and dependency sync across Node-based projects.
+| Project                     | Hub Type        | Client Niche               | Strategic Focus                                                 |
+| :-------------------------- | :-------------- | :------------------------- | :-------------------------------------------------------------- |
+| **Restoranvizija**          | Legacy (Vite)   | Fine Dining / Fusion       | Visual storytelling & premium reservation UX.                   |
+| **Vegeterija**              | Legacy (Vite)   | Health & Lifestyle         | Fresh, vibrant aesthetics with lightning-fast load times.       |
+| **Chicolata mazz**          | Legacy (Vite)   | Luxury Artisanal           | High-end product showcase with glassmorphism & fluid motion.    |
+| **Grilli**                  | Legacy (Vite)   | Classic Steakhouse         | Dark, mood-driven design that triggers immediate appetite.      |
+| **Kafana Prijepolje**       | Legacy (Vite)   | Cultural / Ethnic          | Blending traditional hospitality with modern web accessibility. |
+| **Eco Coolers Pro**         | Legacy (Vite)   | B2B / Industrial           | Clean, professional layout focused on lead generation & specs.  |
+| **Elena Vance**             | Legacy (Vite)   | Personal Branding          | Editorial typography and minimalist portfolio flow.             |
+| **Duomo**                   | Legacy (Vite)   | Fast-Casual Italian        | Mobile-first interactive menus for on-the-go conversion.        |
+| **Donji Grad**              | Legacy (Vite)   | Urban Social / Cafe        | Scroll-triggered lifestyle animations that build brand vibe.    |
+| **Cosak**                   | Legacy (Vite)   | Local Bistro / Bar         | Hyper-optimized one-tap information access.                     |
+| **Kafanica Kod Dede**       | Legacy (Vite)   | Rustic / Traditional       | Custom illustrative elements for unique brand identity.         |
+| **Kararavan International** | Legacy (Vite)   | Logistics / Travel         | Complex data routing handled with elegant, simple UI.           |
+| **Pravi Spoj**              | Legacy (Vite)   | Modern Networking          | High-friction form optimization using Zod & TanStack.           |
+| **Pozivnice.mj**            | Legacy (Vite)   | Event & Wedding Stationery | Interactive RSVP flows & luxury digital invitations.            |
+| **The Cups Cafeteria**      | HTML / CSS / JS | Specialty Coffee Roaster   | Artisanal brand storytelling & dynamic coffee menus.            |
+| **Midorijama House**        | HTML / CSS / JS | Architecture & Hospitality | Zen minimalist aesthetic, high-res visual gallery.              |
+| **Igraonica Uzivancija**    | HTML / CSS / JS | Kids Playcenter & Venue    | Vibrant, family-friendly layout & reservation inquiries.        |
+| **Frizerski salon**         | HTML / CSS / JS | Luxury Men's Grooming      | Dark aesthetic, transparent pricing & instant WhatsApp booking. |
+| **Slatka Mala Kafanica**    | HTML / CSS / JS | Traditional Serbian Tavern | Warm rustic charm, interactive menu & table reservations.       |
+| **Valore Interiors**        | HTML / CSS / JS | Bespoke Interior & Joinery | High-end dark minimalism, category portfolio & mobile leads.    |
+| **Tim Plast**               | HTML / CSS / JS | PEHD Tanks & Reservoirs    | Interactive tank & septic volume configurator, WhatsApp & email leads. |
+| **MB Shop**                 | HTML / CSS / JS | Boutique Gift & Kids Shop  | Clean catalog layout, Eugen chocolates & instant WhatsApp order. |
+| **Ora Books**               | HTML / CSS / JS | Publishing & Bookbinding   | Editorial elegance, live publishing cost calculator, sample excerpts & author consultation booking. |
+| **Ana Drobnjak**            | HTML / CSS / JS | Nutrition & Dietetics      | Personalized nutrition plans, interactive client onboarding & 48h plan turnaround. |
+| **DM Professional**         | HTML / CSS / JS | Accounting & Finance       | Specialized bookkeeping for construction firms & SMEs, direct lead inquiries. |
+| **Keramičar Miša**          | HTML / CSS / JS | Tile & Ceramic Craft       | Bathroom & terrace tiling portfolio, one-tap Viber/WhatsApp call and inquiry. |
+| **Kickpoint.rs**            | HTML / CSS / JS | Streetwear & Sneakers      | Top trending sneaker drops in Serbia, cash on delivery & 48h home delivery. |
+| **DI PLANS**                | HTML / CSS / JS | Construction Engineering   | Engineering & technical consulting, property inspection & documentation audits. |
+| **3D Stolarski Šabloni**    | HTML / CSS / JS | Carpentry & 3D Tools       | Custom 3D-printed templates for carpenters, quick ordering & precision tools. |
+| **SILA Beauty Studio**      | HTML / CSS / JS | Aesthetic & Body Treatments | Doctor-supervised EMS, cavitation, lymphatic drainage & IV therapy with consultation booking. |
+| **Prevent Plus Q**          | HTML / CSS / JS | Workplace Health & Safety  | B2B OSH compliance, risk assessment documentation & direct consultation scheduling in Belgrade. |
+| **Klima Centar Valjevo**    | HTML / CSS / JS | HVAC & Heat Pumps          | AC and heat pump sales, installation, servicing, pricing overview & one-tap inquiry in Valjevo. |
+| **Protect Center**          | HTML / CSS / JS | Technical Inspections & OSH | Workplace safety, electrical & environmental testing with instant quote flow in Užice. |
+| **Studio S**                | HTML / CSS / JS | Illuminated Signs & Print  | Custom neon/LED signage, vehicle wraps, large-format print & gallery showcase in Niš. |
+| **Krstić Parketi**          | HTML / CSS / JS | Parquet & Wood Flooring    | Parquet installation, sanding, polishing & lacquering with instant WhatsApp inquiry. |
+| **A. Jovanov obrada kamena**| HTML / CSS / JS | Stone Masonry & Marble     | Custom monuments, granite countertops & staircases with direct phone and email inquiry. |
+| **Lakić Ekspert Auto Centar**| HTML / CSS / JS| Vehicle Inspection & Insurance | Technical inspection, vehicle registration, insurance & appointment booking in Sombor. |
+| **Trgovina Ilić**           | HTML / CSS / JS | Local Grocery & Delicatessen | Weekly deals catalog, fresh produce & bakery highlights, opening hours & directions in Užice. |
+| **Rodjendan** *(excluded)*  | Standalone App  | Interactive Greeting       | Interactive birthday card with microphone candle blowing, realistic flame & fireworks. |
 
 ## Developer Workflow
 
-### 1. Standalone HTML / CSS / JS Demos (18 projects)
+### 1. Assemble & Verify Unified Demo Hub (No `npm install` Required)
 
-Projects such as `klima-centar`, `prevent-plus-q`, `sila-beauty-studio`, `di-plans`, and `3d-stolarski-sabloni` require no install or build step. Open `index.html` directly in a browser or serve the folder locally:
+Both `assemble-demos.mjs` and `verify-hub.mjs` use pure Node.js built-ins:
 
 ```bash
-npx serve "klima-centar"
+npm run assemble   # Builds public-demos/ + /demo/ overview hub
+npm test           # Runs scripts/verify-hub.mjs integrity audit
 ```
 
-### 2. Vite / React Workspaces (15 projects)
+### 2. Preview Locally
 
-1. **Install Dependencies:**
+Serve the assembled hub or an individual standalone HTML demo locally:
 
-   ```bash
-   npm install
-   ```
+```bash
+npx serve "public-demos"
+# or directly open a single standalone demo folder:
+npx serve "trgovina-ilic"
+```
 
-2. **Run a Workspace Project:**
+### 3. Legacy Vite / React Workspaces (Only if Rebuilding a Legacy Demo)
 
-   ```bash
-   cd "Restoranvizija" # or any Vite workspace folder
-   npm run dev
-   ```
+All `14` legacy Vite demos are pre-built inside `legacy-builds/<slug>/` for fast Netlify deploys. Only install dependencies if you need to edit and rebuild one of those older workspaces:
 
-3. **Build All Workspaces:**
-
-   ```bash
-   npm run build # from repository root
-   ```
+```bash
+npm install
+cd "Restoranvizija"
+npm run dev
+```
 
 ---
 
