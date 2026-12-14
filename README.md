@@ -21,13 +21,13 @@ Each markdown document in this repository details a specific project or platform
 
 All core projects maintain their canonical README documentation here and inside their root project repositories:
 
-- [**Milan Web Portal**](Milan%20Web%20Portal.md) ([Official Website](https://milanwebportal.com)): Flagship agency platform, live client portal, automated 24/7 uptime monitoring (`status.milanwebportal.com`), website scanner, and payment ecosystem.
-- [**All In One Extension**](All%20In%20One.md) ([GitHub Repo](https://github.com/milan-petkovski/All-In-One)): Universal productivity Chrome extension (`v1.6.0`) with 15 built-in tools, published in 55 languages.
-- [**GEO Ride Simulator**](GEO%20Ride.md) ([GitHub Repo](https://github.com/milan-petkovski/GEO-Ride)): Real-time 3D geospatial driving simulation (`v1.2.8`) built with Mapbox GL JS and Three.js (129/129 automated tests).
-- [**GymGO Fitness App**](GymGO.md) ([GitHub Repo](https://github.com/milan-petkovski/GymGO)): Cross-platform athlete workout tracker (`v1.0.4`) with Smart Algorithmic Overload Engine, 566+ food macro database, offline-first sync, Expo 54, React Native 0.81, and Supabase.
-- [**KickALL Ecosystem**](KickALL.md) ([GitHub Repo](https://github.com/milan-petkovski/KickALL)): Kick.com live streaming automation suite, 4 specialized studios, moderation bots, and OBS overlays (288/288 automated tests).
+- [**Milan Web Portal**](Milan%20Web%20Portal.md) ([Official Website](https://milanwebportal.com)): Flagship agency platform, transparent pricing hub, live client portal, automated 24/7 uptime monitoring (`status.milanwebportal.com`), website scanner, and payment ecosystem.
+- [**All In One Extension**](All%20In%20One.md) ([GitHub Repo](https://github.com/milan-petkovski/All-In-One)): Universal productivity Chrome extension (`v1.6.1`) with 15 built-in tools, published in 55 languages.
+- [**GEO Ride Simulator**](GEO%20Ride.md) ([GitHub Repo](https://github.com/milan-petkovski/GEO-Ride)): Real-time 3D geospatial driving simulation (`v1.2.10`) built with Mapbox GL JS and Three.js (131/131 automated tests).
+- [**GymGO Fitness App**](GymGO.md) ([GitHub Repo](https://github.com/milan-petkovski/GymGO)): Cross-platform athlete workout tracker (`v1.0.5`) with Smart Algorithmic Overload Engine, 566+ food macro database, offline-first sync, Expo 54, React Native 0.81, and Supabase.
+- [**KickALL Ecosystem**](KickALL.md) ([GitHub Repo](https://github.com/milan-petkovski/KickALL)): Kick.com live streaming automation suite, 4 specialized studios, scheduled auto-timers, moderation bots, and OBS overlays (305/305 automated tests).
 - [**Demo Sajtovi Monorepo**](Demo%20sajtovi.md) ([GitHub Repo](https://github.com/milan-petkovski/Demo-Sajtovi)): Unified Demo Hub (`demo.milanwebportal.com`) with 39 client projects (38 published on hub: 24 zero-build HTML/CSS/JS + 14 pre-built Vite/React legacy demos), automated expiry guard, and PIN-protected `/demo` dashboard.
-- [**Tutz Community Platform**](Tutz.md) ([Live Portal](https://tutz.rs)): Creator portal, real-time giveaways, interactive quizzes, and e-commerce shop (`tutzshop.com`).
+- [**Tutz Community Platform**](Tutz.md) ([Live Portal](https://tutz.rs)): Creator portal, real-time giveaways, interactive quizzes, partner bonuses hub (`/bonusi`), and e-commerce shop (`tutzshop.com`).
 
 ---
 
@@ -41,7 +41,7 @@ Comprehensive technical case studies and architectural overviews for live client
 | **UGROW** | [UGROW.md](UGROW.md) | [getugrow.com](https://getugrow.com) | Email marketing agency landing page and audit funnel. |
 | **Original Auto Delovi** | [Original Autodelovi.md](Original%20Autodelovi.md) | [originalautodelovi.com](https://originalautodelovi.com) | Automotive OEM parts portal and VIN inquiry engine. |
 | **Ketering Karović** | [Ketering Karovic.md](Ketering%20Karovic.md) | [keteringkarovic.rs](https://keteringkarovic.rs) | Catering company presentation, digital menu, and quote requests. |
-| **Diametrix Systems** | [Diametrix.md](Diametrix.md) | [diametrix-systems.com](https://diametrix-systems.com) | Industrial concrete cutting and drilling engineering services. |
+| **Diametrix Systems** | [Diametrix.md](Diametrix.md) | [diametrix-systems.milanwebportal.com](https://diametrix-systems.milanwebportal.com) | Industrial concrete cutting and drilling engineering services. |
 | **Mlađa** | [Mladja.md](Mladja.md) | [mladja.milanwebportal.com](https://mladja.milanwebportal.com) | Second-hand appliance marketplace and quote calculator. |
 | **Tutz Shop** | [Tutz Shop.md](Tutz%20Shop.md) | [tutzshop.com](https://tutzshop.com) | Official merchandise storefront and e-commerce order system. |
 | **Leafy Mindset** | [Leafy Mindset.md](Leafy%20Mindset.md) | [leafymindset.milanwebportal.com](https://leafymindset.milanwebportal.com) | High-conversion eBook landing page in personal wellness. |

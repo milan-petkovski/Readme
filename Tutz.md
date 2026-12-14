@@ -51,6 +51,13 @@ Visit [/linktree](https://tutz.rs/linktree) to quickly access:
 - Channel support options via secure PayPal donations.
 - Verified discount codes from official brand partners (Noro, Waterdrop, Temu, DXRacer).
 
+### 4. Exclusive Partner Bonuses & Promo Codes
+
+Visit [/bonusi](https://tutz.rs/bonusi) for verified 18+ partner offers and official creator promo codes:
+
+- Curated gaming and entertainment bonus offers (`NV Casino` and `Skin.Club` with official code `TUTZ`).
+- Direct claim instructions, transparent terms, and responsible 18+ disclosure.
+
 ---
 
 ## SEO, AEO, GEO & Core Web Vitals (CWV) Architecture
@@ -58,7 +65,7 @@ Visit [/linktree](https://tutz.rs/linktree) to quickly access:
 Following industry-leading optimization standards (modeled on the high-performance architecture of GEO Ride):
 
 - **Search Engine Optimization (SEO)**:
-  - Canonical link architecture across all routes (`/`, `/giveaway`, `/linktree`, `/kviz`).
+  - Canonical link architecture across all routes (`/`, `/giveaway`, `/linktree`, `/kviz`, `/bonusi`).
   - Googlebot and Bingbot indexing directives (`max-snippet:-1`, `max-image-preview:large`, `max-video-preview:-1`).
   - Generated Open Graph 1200x630 social cards (`/images/og.jpg`) with native Twitter Cards.
   - Geo-targeting metadata for Belgrade, Serbia (RS, geo.position, ICBM).

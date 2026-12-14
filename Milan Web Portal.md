@@ -36,7 +36,7 @@
   - [3. Interactive Project Cost Estimator (`procena.html`)](#3-interactive-project-cost-estimator-procenahtml)
   - [4. Client Payment Portal (`payment.html`)](#4-client-payment-portal-paymenthtml)
   - [5. 24/7 Automated Uptime System (`status/`)](#5-247-automated-uptime-system-status)
-  - [6. Website Scanner, Blog & Admin Operations](#6-website-scanner-blog--admin-operations)
+  - [6. Pricing Hub, Website Scanner, Blog & Admin Operations](#6-pricing-hub-website-scanner-blog--admin-operations)
 - [System Architecture](#system-architecture)
 - [Tech Stack](#tech-stack)
 - [Local Development & Build](#local-development--build)
@@ -79,10 +79,11 @@ The architecture emphasizes sub-second Core Web Vitals, zero bloat, mobile-first
 - Public status dashboard at [status.milanwebportal.com](https://status.milanwebportal.com) providing real-time telemetry on all live production client sites and API services.
 - Background health checks powered by Supabase Edge Functions with automatic incident logging, latency metrics, and client add-on service requests.
 
-### 6. Website Scanner, Blog & Admin Operations
+### 6. Pricing Hub, Website Scanner, Blog & Admin Operations
 
+- **Transparent Pricing & Service Packages (`cena-izrade-sajta.html`)**: Clear breakdown of web engineering packages, e-commerce setups, maintenance tiers, and add-on capabilities.
 - **Website Performance & SEO Scanner (`skener-sajta.html`)**: Instant diagnostic scanner powered by Netlify serverless functions (`/api/scan-website`) for prospective clients.
-- **Technical Blog & Case Studies (`blog/`, `studija-*.html`)**: Dedicated SEO landing pages, industry guides, and verified client case studies.
+- **Technical Blog & Case Studies (`blog/`, `studija-*.html`)**: Dedicated SEO & AEO/GEO landing pages, Serbian e-commerce card payment and NBS IPS QR implementation guides, and verified client case studies.
 - **Internal Admin Portal (`admin.milanwebportal.com`)**: Centralized dashboard for monitoring operations, client requests, and automated IndexNow submissions.
 
 ---
