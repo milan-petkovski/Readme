@@ -82,6 +82,7 @@ The architecture emphasizes sub-second Core Web Vitals, zero bloat, mobile-first
 ### 6. Pricing Hub, Website Scanner, Blog & Admin Operations
 
 - **Transparent Pricing & Service Packages (`cena-izrade-sajta.html`)**: Clear breakdown of web engineering packages, e-commerce setups, maintenance tiers, and add-on capabilities.
+- **B2B Agency Partnership Hub (`partneri.html`, `/partneri` & `/partners`)**: Bilingual (SR/EN) agency partnership page covering White-Label and 15% referral models, SRB and EU/UK/US pricing tiers, interactive Consent Mode v2 / Enhanced Conversions / Server-Side CAPI tracking architecture inspector, and accessible partner inquiry form.
 - **Website Performance & SEO Scanner (`skener-sajta.html`)**: Instant diagnostic scanner powered by Netlify serverless functions (`/api/scan-website`) for prospective clients.
 - **Technical Blog & Case Studies (`blog/`, `studija-*.html`)**: Dedicated SEO & AEO/GEO landing pages, Serbian e-commerce card payment and NBS IPS QR implementation guides, and verified client case studies.
 - **Internal Admin Portal (`admin.milanwebportal.com`)**: Centralized dashboard for monitoring operations, client requests, and automated IndexNow submissions.
