@@ -133,8 +133,24 @@ cd android
 
 ---
 
+## The Story &amp; Support
+
+Hi! I am Milan Petkovski, a 20-year-old software engineering student and web developer from Belgrade, Serbia. I built **MWP Horizon** to bring real-time astronomical precision, live weather atmosphere, and battery-friendly Super AMOLED landscapes seamlessly to both Android and Windows 11.
+
+If you appreciate this engine and want to support ongoing development and cloud infrastructure:
+
+- [Support via PayPal](https://paypal.me/milanwebportal)
+
+---
+
 ## Author &amp; Support
 
 - **Author:** Milan Petkovski ([Milan Web Portal](https://milanwebportal.com))
+- **Privacy Policy:** [milanwebportal.com/horizon-privacy](https://milanwebportal.com/horizon-privacy)
 - **Contact:** [contact@milanwebportal.com](mailto:contact@milanwebportal.com)
 - **GitHub:** [github.com/milan-petkovski](https://github.com/milan-petkovski)
+- **Support:** [Support via PayPal](https://paypal.me/milanwebportal)
+
+---
+
+<p align="center">Designed and Engineered by <b>Milan Web Portal</b></p>

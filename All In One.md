@@ -7,7 +7,7 @@
 
   <p>
     <a href="https://chromewebstore.google.com/detail/hmkcbieabcldlndhjeemggokhlebjoem"><img src="https://img.shields.io/badge/Chrome_Web_Store-Available-blue?logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
-    <img src="https://img.shields.io/badge/Version-1.6.1-00ff88" alt="Version 1.6.1" />
+    <img src="https://img.shields.io/badge/Version-1.6.2-00ff88" alt="Version 1.6.2" />
     <img src="https://img.shields.io/badge/Languages-55_Supported-success" alt="55 Languages Supported" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-EULA-green" alt="License" /></a>
   </p>
@@ -103,7 +103,7 @@ The All In One ecosystem includes a high-performance web platform that serves as
 ### 🛠️ Extension: Manual (Developer Mode)
 
 1. Go to the [Releases](https://github.com/milan-petkovski/All-In-One/releases) section of this repository
-2. Download the latest `All.In.One.zip` file
+2. Download the latest release `.zip` archive
 3. Extract the archive into a separate folder
 4. Open your browser and navigate to `chrome://extensions/`
 5. Enable **Developer mode** in the top right corner
