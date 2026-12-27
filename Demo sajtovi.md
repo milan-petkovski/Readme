@@ -1,8 +1,8 @@
 # Premium Client Demos & Unified Demo Hub
 
 <p>
-  <img src="https://img.shields.io/badge/Projects-39_Total-emerald" alt="39 Projects" />
-  <img src="https://img.shields.io/badge/Demo_Hub-38_Published-d3ad7f" alt="38 Published on Hub" />
+  <img src="https://img.shields.io/badge/Projects-42_Total-emerald" alt="42 Projects" />
+  <img src="https://img.shields.io/badge/Demo_Hub-41_Published-d3ad7f" alt="41 Published on Hub" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-ISC-blue.svg" alt="License: ISC" /></a>
   <img src="https://img.shields.io/badge/HTML5%20%2F%20CSS3%20%2F%20JS-Zero_Build-E34F26" alt="HTML5 CSS3 JS" />
   <img src="https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Netlify-Edge_Functions-00C7B7?logo=netlify&logoColor=white" alt="Netlify Edge Functions" />
 </p>
 
-A unified monorepo and automated publishing platform hosting **39 client demo projects & prototypes** (**38** published through the **Unified Demo Hub** at `https://demo.milanwebportal.com/<slug>/`: **24** zero-build standalone HTML/CSS/JS sites and **14** pre-built legacy Vite/React demos, plus **1** standalone interactive greeting app `Rodjendan`). Every client demo is art-directed, mobile-first, and focused on conversion rather than generic templates.
+A unified monorepo and automated publishing platform hosting **42 client demo projects & prototypes** (**41** published through the **Unified Demo Hub** at `https://demo.milanwebportal.com/<slug>/`: **27** zero-build standalone HTML/CSS/JS sites and **14** pre-built legacy Vite/React demos, plus **1** standalone interactive greeting app `Rodjendan`). Every client demo is art-directed, mobile-first, and focused on conversion rather than generic templates.
 
 > **"If you can't wow them with a demo, you won't win the contract."**  
 > One repository, one Netlify deployment, instant subfolder publishing, automated expiry guard, and a PIN-protected internal dashboard.
@@ -19,17 +19,17 @@ A unified monorepo and automated publishing platform hosting **39 client demo pr
 
 Instead of managing dozens of separate Netlify sites, every client demo deploys from this single repository (`main`) into the unified Netlify project `mwp-demos` (`https://demo.milanwebportal.com`):
 
-- **Central Registry (`demos-registry.json`):** Single source of truth for all `38` published demos (`slug`, `client`, `created`, `updated`, `expires`, `type`, `spaSlugs`, and case-insensitive `excludedFolders`).
-- **Fast Static Assembler (`scripts/assemble-demos.mjs`):** Runs on Netlify build (`~1s` with `NPM_FLAGS="--dry-run"`), copies all `24` plain HTML demos and `14` pre-built `legacy-builds/`, injects `<meta name="robots" content="noindex, nofollow">` and `/mwp-demo-guard.js`, and generates the `/demo/` overview dashboard (`public-demos/`).
+- **Central Registry (`demos-registry.json`):** Single source of truth for all `41` published demos (`slug`, `client`, `created`, `updated`, `expires`, `type`, `spaSlugs`, and case-insensitive `excludedFolders`).
+- **Fast Static Assembler (`scripts/assemble-demos.mjs`):** Runs on Netlify build (`~1s` with `NPM_FLAGS="--dry-run"`), copies all `27` plain HTML demos and `14` pre-built `legacy-builds/`, injects `<meta name="robots" content="noindex, nofollow">` and `/mwp-demo-guard.js`, and generates the `/demo/` overview dashboard (`public-demos/`).
 - **Centralized Demo Guard (`mwp-demo-guard.js`):**
   - Renders a pinned top bar (`Besplatan demo za <Klijent> | Aktivan do <DD.MM.YYYY.>`) with a direct **`Piši za izmene`** WhatsApp CTA and automatic fixed/sticky navbar offset adjustment.
   - Automatically displays a branded Milan Web Portal expiry lock screen after the 10-day window (bypassable on `localhost`, `file:`, or via `?preview=1`, testable via `?test_expired=1`).
-  - Silently records demo opens via Supabase RPC (`public.demo_views`) for live sales follow-up tracking.
+  - Silently records demo opens via Supabase RPC (`public.demo_views`) for live sales follow-up tracking, with persistent owner-device exclusion (`mwp_ignore_views` set via `?preview=1` or `?ignore_views=1`, resettable via `?ignore_views=0`).
 - **PIN-Protected Internal Hub (`/demo`):** Protected server-side by a Netlify Edge Function (`netlify/edge-functions/demo-hub-auth.ts`) with constant-time PIN verification (`DEMO_HUB_PIN`), signed HMAC-SHA256 `HttpOnly` session cookies (30 days), `no-store` caching, and a sortable/filterable client dashboard (`scripts/demo-hub-template.html`).
 - **Routing, SEO Isolation & Custom 404 (`netlify.toml`, `404.html`, `robots.txt`):** Root `/` redirects (`302`) to `https://milanwebportal.com/demo`, SPA rewrites handle legacy React routers (`duomo`, `elena-vance`, `pravi-spoj`), `X-Robots-Tag: noindex, nofollow` + `Disallow: /` keep client drafts out of search engines, and unmatched paths render a branded `404.html`.
 - **Automated Hub Verification (`scripts/verify-hub.mjs`):** Zero-dependency integrity checker (`npm test`) validating registry schemas, slug uniqueness, case-insensitive exclusions, legacy builds, `netlify.toml` SPA rules, UTF-8 without BOM, guard injection, and assembled output.
 
-## Strategic Portfolio Showcase (39 Projects)
+## Strategic Portfolio Showcase (42 Projects)
 
 Each project was built with a specific client goal in mind: proving that a bespoke digital presence can be delivered fast and engineered for conversion.
 
@@ -73,6 +73,9 @@ Each project was built with a specific client goal in mind: proving that a bespo
 | **A. Jovanov obrada kamena**| HTML / CSS / JS | Stone Masonry & Marble     | Custom monuments, granite countertops & staircases with direct phone and email inquiry. |
 | **Lakić Ekspert Auto Centar**| HTML / CSS / JS| Vehicle Inspection & Insurance | Technical inspection, vehicle registration, insurance & appointment booking in Sombor. |
 | **Trgovina Ilić**           | HTML / CSS / JS | Local Grocery & Delicatessen | Weekly deals catalog, fresh produce & bakery highlights, opening hours & directions in Užice. |
+| **Kamenorezačka radnja Čarapani** | HTML / CSS / JS | Stone Masonry & Monuments | Granite monuments, stone cutting, lettering & direct phone inquiry in Kamenare, Kruševac. |
+| **Granit Crnoglavac**       | HTML / CSS / JS | Marble & Granite Craft     | Custom stone, marble and granite processing, memorial catalog & direct consultation in Vrnjačka Banja. |
+| **SZR Bradeks**             | HTML / CSS / JS | Concrete Fencing & Production | Reinforced concrete fence models, interactive gallery, production specs & installation in Pančevo. |
 | **Rodjendan** *(excluded)*  | Standalone App  | Interactive Greeting       | Interactive birthday card with microphone candle blowing, realistic flame & fireworks. |
 
 ## Developer Workflow
@@ -93,7 +96,7 @@ Serve the assembled hub or an individual standalone HTML demo locally:
 ```bash
 npx serve "public-demos"
 # or directly open a single standalone demo folder:
-npx serve "trgovina-ilic"
+npx serve "bradeks"
 ```
 
 ### 3. Legacy Vite / React Workspaces (Only if Rebuilding a Legacy Demo)
