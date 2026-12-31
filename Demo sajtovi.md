@@ -1,8 +1,8 @@
 # Premium Client Demos & Unified Demo Hub
 
 <p>
-  <img src="https://img.shields.io/badge/Projects-42_Total-emerald" alt="42 Projects" />
-  <img src="https://img.shields.io/badge/Demo_Hub-41_Published-d3ad7f" alt="41 Published on Hub" />
+  <img src="https://img.shields.io/badge/Projects-44_Total-emerald" alt="44 Projects" />
+  <img src="https://img.shields.io/badge/Demo_Hub-43_Published-d3ad7f" alt="43 Published on Hub" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-ISC-blue.svg" alt="License: ISC" /></a>
   <img src="https://img.shields.io/badge/HTML5%20%2F%20CSS3%20%2F%20JS-Zero_Build-E34F26" alt="HTML5 CSS3 JS" />
   <img src="https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite&logoColor=white" alt="Vite 8" />
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Netlify-Edge_Functions-00C7B7?logo=netlify&logoColor=white" alt="Netlify Edge Functions" />
 </p>
 
-A unified monorepo and automated publishing platform hosting **42 client demo projects & prototypes** (**41** published through the **Unified Demo Hub** at `https://demo.milanwebportal.com/<slug>/`: **27** zero-build standalone HTML/CSS/JS sites and **14** pre-built legacy Vite/React demos, plus **1** standalone interactive greeting app `Rodjendan`). Every client demo is art-directed, mobile-first, and focused on conversion rather than generic templates.
+A unified monorepo and automated publishing platform hosting **44 client demo projects & prototypes** (**43** published through the **Unified Demo Hub** at `https://demo.milanwebportal.com/<slug>/`: **29** zero-build standalone HTML/CSS/JS sites and **14** pre-built legacy Vite/React demos, plus **1** standalone interactive greeting app `Rodjendan`). Every client demo is art-directed, mobile-first, and focused on conversion rather than generic templates.
 
 > **"If you can't wow them with a demo, you won't win the contract."**  
 > One repository, one Netlify deployment, instant subfolder publishing, automated expiry guard, and a PIN-protected internal dashboard.
@@ -19,8 +19,8 @@ A unified monorepo and automated publishing platform hosting **42 client demo pr
 
 Instead of managing dozens of separate Netlify sites, every client demo deploys from this single repository (`main`) into the unified Netlify project `mwp-demos` (`https://demo.milanwebportal.com`):
 
-- **Central Registry (`demos-registry.json`):** Single source of truth for all `41` published demos (`slug`, `client`, `created`, `updated`, `expires`, `type`, `spaSlugs`, and case-insensitive `excludedFolders`).
-- **Fast Static Assembler (`scripts/assemble-demos.mjs`):** Runs on Netlify build (`~1s` with `NPM_FLAGS="--dry-run"`), copies all `27` plain HTML demos and `14` pre-built `legacy-builds/`, injects `<meta name="robots" content="noindex, nofollow">` and `/mwp-demo-guard.js`, and generates the `/demo/` overview dashboard (`public-demos/`).
+- **Central Registry (`demos-registry.json`):** Single source of truth for all `43` published demos (`slug`, `client`, `created`, `updated`, `expires`, `type`, `spaSlugs`, and case-insensitive `excludedFolders`).
+- **Fast Static Assembler (`scripts/assemble-demos.mjs`):** Runs on Netlify build (`~1s` with `NPM_FLAGS="--dry-run"`), copies all `29` plain HTML demos and `14` pre-built `legacy-builds/`, injects `<meta name="robots" content="noindex, nofollow">` and `/mwp-demo-guard.js`, and generates the `/demo/` overview dashboard (`public-demos/`).
 - **Centralized Demo Guard (`mwp-demo-guard.js`):**
   - Renders a pinned top bar (`Besplatan demo za <Klijent> | Aktivan do <DD.MM.YYYY.>`) with a direct **`Piši za izmene`** WhatsApp CTA and automatic fixed/sticky navbar offset adjustment.
   - Automatically displays a branded Milan Web Portal expiry lock screen after the 10-day window (bypassable on `localhost`, `file:`, or via `?preview=1`, testable via `?test_expired=1`).
@@ -29,7 +29,7 @@ Instead of managing dozens of separate Netlify sites, every client demo deploys 
 - **Routing, SEO Isolation & Custom 404 (`netlify.toml`, `404.html`, `robots.txt`):** Root `/` redirects (`302`) to `https://milanwebportal.com/demo`, SPA rewrites handle legacy React routers (`duomo`, `elena-vance`, `pravi-spoj`), `X-Robots-Tag: noindex, nofollow` + `Disallow: /` keep client drafts out of search engines, and unmatched paths render a branded `404.html`.
 - **Automated Hub Verification (`scripts/verify-hub.mjs`):** Zero-dependency integrity checker (`npm test`) validating registry schemas, slug uniqueness, case-insensitive exclusions, legacy builds, `netlify.toml` SPA rules, UTF-8 without BOM, guard injection, and assembled output.
 
-## Strategic Portfolio Showcase (42 Projects)
+## Strategic Portfolio Showcase (44 Projects)
 
 Each project was built with a specific client goal in mind: proving that a bespoke digital presence can be delivered fast and engineered for conversion.
 
@@ -76,6 +76,8 @@ Each project was built with a specific client goal in mind: proving that a bespo
 | **Kamenorezačka radnja Čarapani** | HTML / CSS / JS | Stone Masonry & Monuments | Granite monuments, stone cutting, lettering & direct phone inquiry in Kamenare, Kruševac. |
 | **Granit Crnoglavac**       | HTML / CSS / JS | Marble & Granite Craft     | Custom stone, marble and granite processing, memorial catalog & direct consultation in Vrnjačka Banja. |
 | **SZR Bradeks**             | HTML / CSS / JS | Concrete Fencing & Production | Reinforced concrete fence models, interactive gallery, production specs & installation in Pančevo. |
+| **Preventiva 012**          | HTML / CSS / JS | OSH, Fire Safety & ADR     | Licensed workplace safety, fire protection, environmental compliance, MUP permit gallery & B2B quotes in Požarevac. |
+| **Dental Desire**           | HTML / CSS / JS | Dental & Anti-Aging Clinic | Painless dentistry, implantology, prosthetics, non-invasive aesthetic treatments & appointment booking in Surčin. |
 | **Rodjendan** *(excluded)*  | Standalone App  | Interactive Greeting       | Interactive birthday card with microphone candle blowing, realistic flame & fireworks. |
 
 ## Developer Workflow
